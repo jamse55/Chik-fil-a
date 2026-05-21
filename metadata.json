@@ -1,0 +1,6 @@
+{
+  "name": "Chick-fil-A CRO Strategy Hub",
+  "description": "An interactive full-stack workspace and simulation sandbox designed to optimize and audit Chick-fil-A's high-converting digital strategy powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
